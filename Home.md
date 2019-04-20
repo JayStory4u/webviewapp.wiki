@@ -1,0 +1,1 @@
+Open Source Guide : https://opensource.guide/starting-a-project/
